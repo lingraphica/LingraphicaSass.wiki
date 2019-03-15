@@ -1,19 +1,4 @@
-$lingraphica-blue: #00adc6
-$lingraphica-dark-teal: #0089a5
-$lingraphica-orange: #ff9933
-$lingraphica-true-black: #000000
-$lingraphica-pumpkin: #cc5700
-$lingraphica-sky: #76ced9
-$lingraphica-dark-gray: #808285
-$lingraphica-light-gray: #a7a9ac
-$lingraphica-peacock: #006a88
-$lingraphica-soft-purple: #8c6fad
-$lingraphica-grass: #378436
-$lingraphica-burnt-orange: #cc5700
-$lingraphica-true-red: #cb2026
-$lingraphica-sunshine: #f9f06d
-
-`$lingraphica-blue` ![#00adc6](https://placehold.it/15/00adc6/000000?text=+) <br>
+![#00adc6](https://placehold.it/15/00adc6/000000?text=+) `$lingraphica-blue` <br>
 `$lingraphica-dark-teal` ![#0089a5](https://placehold.it/15/0089a5/000000?text=+) <br>
 `$lingraphica-orange` ![#ff9933](https://placehold.it/15/ff9933/000000?text=+) <br>
 `$lingraphica-true-black` ![#000000](https://placehold.it/15/000000/000000?text=+) <br>
