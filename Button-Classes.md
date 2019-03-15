@@ -6,9 +6,4 @@
 `.btn-lingraphica-true-red` <br>
 
 #### Example:
-<button
-      class="btn btn-lingraphica-dark-teal btn-block"
-      v-b-modal.image
-      name="image"
-      :disabled="disabled"
-    >Image</button>
+`<button class="btn btn-lingraphica-blue">Hello</button>`
