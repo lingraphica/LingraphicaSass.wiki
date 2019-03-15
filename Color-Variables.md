@@ -13,7 +13,7 @@ $lingraphica-burnt-orange: #cc5700
 $lingraphica-true-red: #cb2026
 $lingraphica-sunshine: #f9f06d
 
-`$lingraphica-blue` ![#00adc6](https://placehold.it/15/00adc6/000000?text=+) 
+`$lingraphica-blue` ![#00adc6](https://placehold.it/15/00adc6/000000?text=+) <br>
 `$lingraphica-dark-teal` ![#0089a5](https://placehold.it/15/0089a5/000000?text=+) 
 `$lingraphica-orange` ![#ff9933](https://placehold.it/15/ff9933/000000?text=+) 
 `$lingraphica-true-black` ![#000000](https://placehold.it/15/000000/000000?text=+) 
