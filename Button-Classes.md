@@ -1,9 +1,9 @@
 ### Button Classes
 
-.btn-lingraphica-blue
-.btn-lingraphica-dark-teal
-.btn-lingraphica-orange
-.btn-lingraphica-true-red
+`.btn-lingraphica-blue` <br>
+`.btn-lingraphica-dark-teal`<br>
+`.btn-lingraphica-orange` <br>
+`.btn-lingraphica-true-red` <br>
 
 #### Example:
 <button
