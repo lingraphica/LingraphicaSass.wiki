@@ -6,5 +6,4 @@
       <li class="nav-item">Nav Item Text</li>
     </ul>
   </div>
-</nav>
-`
+</nav>`
