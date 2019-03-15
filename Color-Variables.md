@@ -1,0 +1,15 @@
+$lingraphica-blue: #00adc6;
+$lingraphica-dark-teal: #0089a5;
+$lingraphica-orange: #ff9933;
+$lingraphica-true-black: #000000;
+$lingraphica-pumpkin: #cc5700;
+$lingraphica-sky: #76ced9;
+$lingraphica-dark-gray: #808285;
+$lingraphica-light-gray: #a7a9ac;
+$lingraphica-peacock: #006a88;
+$lingraphica-soft-purple: #8c6fad;
+$lingraphica-grass: #378436;
+$lingraphica-burnt-orange: #cc5700;
+$lingraphica-true-red: #cb2026;
+$lingraphica-sunshine: #f9f06d;
+
