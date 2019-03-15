@@ -21,8 +21,8 @@ $lingraphica-sunshine: #f9f06d
 `$lingraphica-sky` ![#76ced9](https://placehold.it/15/76ced9/000000?text=+) <br>
 `$lingraphica-dark-gray` ![#808285](https://placehold.it/15/808285/000000?text=+) <br>
 `$lingraphica-light-gray` ![#a7a9ac](https://placehold.it/15/a7a9ac/000000?text=+) <br>
-`$lingraphica-peacock' ![#006a88](https://placehold.it/15/006a88/000000?text=+) <br>
-`$lingraphica-soft-purple' ![#8c6fad](https://placehold.it/15/8c6fad/000000?text=+) <br>
+`$lingraphica-peacock` ![#006a88](https://placehold.it/15/006a88/000000?text=+) <br>
+`$lingraphica-soft-purple` ![#8c6fad](https://placehold.it/15/8c6fad/000000?text=+) <br>
 `$lingraphica-grass` ![#378436](https://placehold.it/15/378436/000000?text=+) <br>
 `$lingraphica-burnt-orange` ![#cc5700](https://placehold.it/15/cc5700/000000?text=+) <br>
 `$lingraphica-true-red` ![#cb2026](https://placehold.it/15/cb2026/000000?text=+) <br>
